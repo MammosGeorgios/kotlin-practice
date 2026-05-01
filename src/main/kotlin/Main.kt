@@ -1,10 +1,9 @@
 package gr.mammos.practice
 
-import gr.mammos.practice.exercices.isEvenNumberWithIfStatement
-import gr.mammos.practice.exercices.isEvenNumberWithPatternMatching
+import gr.mammos.practice.loops.readNumbersInLoop
 
 fun main() {
     println("Sup world?")
 //    strings()
-    isEvenNumberWithIfStatement()
+    readNumbersInLoop()
 }
